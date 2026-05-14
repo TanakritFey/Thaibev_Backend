@@ -55,20 +55,6 @@ go mod tidy
 
 ---
 
-# Environment Variables
-
-Create `.env` file in root backend folder.
-
-```env
-DB_HOST=localhost
-DB_PORT=3306
-DB_USER=root
-DB_PASSWORD=your_password
-DB_NAME=it04db
-```
-
----
-
 # Database
 
 Create database in MySQL.
