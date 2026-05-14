@@ -1,0 +1,50 @@
+// ...existing code...
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Go build / binaries
+/bin/
+build/
+out/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Go test / coverage / profiling
+coverage.out
+*.test
+*.prof
+
+# Dependency / vendor
+vendor/
+
+# Go tooling
+*.modcache
+*.cache
+
+# Generated files
+*.db
+*.sqlite3
+*.sql
+*.log
+*.pem
+*.key
+
+# IDEs / editors
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Misc
+logs/
+tmp/
+*.bak
+// ...existing
